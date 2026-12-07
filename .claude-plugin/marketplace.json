@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Skill personali per Claude Code (basate su anthropics/skills)",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "plugins": [
     {
